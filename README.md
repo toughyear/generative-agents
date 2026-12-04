@@ -27,6 +27,8 @@ Or check out the [demo video](https://www.youtube.com/watch?v=hU4fJ1Gwxag) on Yo
 
 ## Usage ⚙️
 
+To run the example game locally, follow the [Phaser demo setup](examples/phaser/README.md#run-the-phaser-demo-locally).
+
 We have started with a TypeScript implementation of the agent architecture and plan to add more languages in the future.
 
 You can create a sample agent with the following code:

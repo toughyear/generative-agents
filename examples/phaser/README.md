@@ -2,6 +2,21 @@
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
+## Run the Phaser demo locally
+
+Clone the repository and run these commands from its root. The demo imports the local TypeScript package, so build that package first.
+
+```sh
+cd core/typescript
+npm install --no-save openai@3.2.1
+npm run build
+cd ../../examples/phaser
+npm install --package-lock=false
+npm start
+```
+
+Open [http://localhost:3000](http://localhost:3000), enter your own key in the **OpenAI API Key** field, and click **Set Key**. The game runs locally and sends model requests to the OpenAI API.
+
 ## Available Scripts
 
 In the project directory, you can run:
